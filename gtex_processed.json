@@ -1,0 +1,3801 @@
+{
+  "clusters": [
+    {
+      "id": 0,
+      "name": "Cell Defense & Stress Response",
+      "topGenes": [
+        "COL5A1",
+        "CCL21",
+        "PGM5",
+        "PPL",
+        "ADCY3",
+        "APOBEC3C",
+        "RFTN1",
+        "RARG",
+        "CHST14"
+      ],
+      "geneCount": 4093
+    },
+    {
+      "id": 1,
+      "name": "Protein Synthesis",
+      "topGenes": [
+        "MYH9",
+        "COL6A2",
+        "ZYX",
+        "TIMP1",
+        "TSPYL2",
+        "ARL2",
+        "ATN1",
+        "SERPING1",
+        "CUTA",
+        "HNRNPDL"
+      ],
+      "geneCount": 2005
+    },
+    {
+      "id": 2,
+      "name": "Immune Response",
+      "topGenes": [
+        "IGKV3-11",
+        "IGKV4-1",
+        "ANO9",
+        "PSD4",
+        "SASH3",
+        "CASP8",
+        "SH3BP1",
+        "RAB25",
+        "TOR4A",
+        "DENND1C"
+      ],
+      "geneCount": 3794
+    },
+    {
+      "id": 3,
+      "name": "Hormonal & Developmental Regulation",
+      "topGenes": [
+        "PRM1",
+        "PRM2",
+        "H1-7",
+        "NPPB",
+        "ROPN1L",
+        "NEB",
+        "PNMA5",
+        "SPECC1-DT",
+        "LINC01561",
+        "RPL3L"
+      ],
+      "geneCount": 16776
+    },
+    {
+      "id": 4,
+      "name": "Energy Production (Mitochondria)",
+      "topGenes": [
+        "MT-CO3",
+        "MT-CO2",
+        "MT-ND4",
+        "MT-ATP6",
+        "MT-CO1",
+        "MT-CYB",
+        "MT-ND2",
+        "MT-ND1",
+        "MT-ATP8",
+        "MT-RNR2"
+      ],
+      "geneCount": 346
+    },
+    {
+      "id": 5,
+      "name": "Muscle & Tissue Structure",
+      "topGenes": [
+        "EGFL8",
+        "CREBZF",
+        "NID1",
+        "SKI",
+        "FNBP1",
+        "UBAP2L",
+        "PIM1",
+        "CLK2",
+        "EMILIN1"
+      ],
+      "geneCount": 3647
+    },
+    {
+      "id": 6,
+      "name": "Metabolism",
+      "topGenes": [
+        "F12",
+        "HPR",
+        "SCGB1B2P",
+        "HIVEP3",
+        "CFAP184",
+        "UBASH3B",
+        "PCSK6",
+        "GLS2",
+        "IFTAP"
+      ],
+      "geneCount": 6203
+    },
+    {
+      "id": 7,
+      "name": "Neuronal Signaling",
+      "topGenes": [
+        "PLP1",
+        "RAB3A",
+        "PAQR6",
+        "GPM6B",
+        "ATP1B2",
+        "PSD",
+        "NNAT",
+        "SCAMP5",
+        "MAP1A",
+        "RTN1"
+      ],
+      "geneCount": 1110
+    }
+  ],
+  "regionData": [
+    {
+      "region": "Bladder",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.5608
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.3665
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.6296
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1037
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.2055
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.3823
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.6943
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.7465
+        }
+      ]
+    },
+    {
+      "region": "Brain & Nervous System",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.0276
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.7586
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.1029
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1238
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.4894
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.84
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.5331
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 2.6786
+        }
+      ]
+    },
+    {
+      "region": "Endocrine & Immune",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.3014
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.1475
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.4828
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1306
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.9534
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.1514
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.6734
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.7974
+        }
+      ]
+    },
+    {
+      "region": "Heart & Vasculature",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.2062
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.1191
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.2718
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0797
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.9492
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.0527
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.5091
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.6792
+        }
+      ]
+    },
+    {
+      "region": "Kidney",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.0734
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.8992
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.33
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.112
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.7143
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.8982
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.5907
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.7321
+        }
+      ]
+    },
+    {
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.1246
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.9284
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.3888
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0988
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.7416
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.9514
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.607
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.6824
+        }
+      ]
+    },
+    {
+      "region": "Lung",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.6671
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.448
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.8504
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1444
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.2095
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.4706
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.8256
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.8035
+        }
+      ]
+    },
+    {
+      "region": "Muscle",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.6844
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.6715
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 0.8368
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0674
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.4598
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.5826
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.3221
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.4691
+        }
+      ]
+    },
+    {
+      "region": "Reproductive",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.6526
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.3996
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.7685
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.2457
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.1775
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.449
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.8655
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.9972
+        }
+      ]
+    },
+    {
+      "region": "Skin & Adipose",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.463
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.2543
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.5442
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.11
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.1351
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.2838
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.6729
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.6995
+        }
+      ]
+    }
+  ],
+  "tissueData": [
+    {
+      "tissue": "Adipose_Subcutaneous",
+      "region": "Skin & Adipose",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.5305
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.3413
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.5301
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0958
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.2092
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.3598
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.637
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.6248
+        }
+      ]
+    },
+    {
+      "tissue": "Adipose_Visceral_Omentum",
+      "region": "Skin & Adipose",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.4288
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.2639
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.4847
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0843
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.1709
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.2545
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.5896
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.6433
+        }
+      ]
+    },
+    {
+      "tissue": "Adrenal_Gland",
+      "region": "Endocrine & Immune",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.1835
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.1083
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.269
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0801
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.8884
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.0817
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.4958
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.7362
+        }
+      ]
+    },
+    {
+      "tissue": "Artery_Aorta",
+      "region": "Heart & Vasculature",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.5628
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.5122
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.546
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1005
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.3047
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.4428
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.6475
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.7601
+        }
+      ]
+    },
+    {
+      "tissue": "Artery_Coronary",
+      "region": "Heart & Vasculature",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.5646
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.4549
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.5727
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0943
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.2881
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.4181
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.6444
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.7588
+        }
+      ]
+    },
+    {
+      "tissue": "Artery_Tibial",
+      "region": "Heart & Vasculature",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.5135
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.4712
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.4352
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0848
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.3057
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.3989
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.5804
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.684
+        }
+      ]
+    },
+    {
+      "tissue": "Bladder",
+      "region": "Bladder",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.5608
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.3665
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.6296
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1037
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.2055
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.3823
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.6943
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.7465
+        }
+      ]
+    },
+    {
+      "tissue": "Brain_Amygdala",
+      "region": "Brain & Nervous System",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.7506
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.5081
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 0.8754
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0893
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.3435
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.5599
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.3996
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 2.7011
+        }
+      ]
+    },
+    {
+      "tissue": "Brain_Anterior_cingulate_cortex_BA24",
+      "region": "Brain & Nervous System",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.8528
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.6281
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 0.9366
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1076
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.3695
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.6788
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.4473
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 2.9711
+        }
+      ]
+    },
+    {
+      "tissue": "Brain_Caudate_basal_ganglia",
+      "region": "Brain & Nervous System",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.8615
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.5827
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 0.9607
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1069
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.3377
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.6555
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.4475
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 2.7474
+        }
+      ]
+    },
+    {
+      "tissue": "Brain_Cerebellar_Hemisphere",
+      "region": "Brain & Nervous System",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.4296
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.0616
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.4376
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.193
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.6319
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.2427
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.7665
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 3.038
+        }
+      ]
+    },
+    {
+      "tissue": "Brain_Cerebellum",
+      "region": "Brain & Nervous System",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.4264
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.0399
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.4682
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.2095
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.5527
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.2326
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.8081
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 3.0669
+        }
+      ]
+    },
+    {
+      "tissue": "Brain_Cortex",
+      "region": "Brain & Nervous System",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.9975
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.7566
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.0527
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1282
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.3783
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.8341
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.5193
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 3.1228
+        }
+      ]
+    },
+    {
+      "tissue": "Brain_Frontal_Cortex_BA9",
+      "region": "Brain & Nervous System",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.0476
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.8306
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.0592
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.13
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.4948
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.8893
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.5179
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 3.2343
+        }
+      ]
+    },
+    {
+      "tissue": "Brain_Hippocampus",
+      "region": "Brain & Nervous System",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.7695
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.4834
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 0.8939
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.092
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.2572
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.563
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.4099
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 2.6658
+        }
+      ]
+    },
+    {
+      "tissue": "Brain_Hypothalamus",
+      "region": "Brain & Nervous System",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.9344
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.6739
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.0342
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.116
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.4379
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.7449
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.494
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 2.7482
+        }
+      ]
+    },
+    {
+      "tissue": "Brain_Nucleus_accumbens_basal_ganglia",
+      "region": "Brain & Nervous System",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.9091
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.6443
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.0008
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1233
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.4281
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.7112
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.4882
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 2.9172
+        }
+      ]
+    },
+    {
+      "tissue": "Brain_Putamen_basal_ganglia",
+      "region": "Brain & Nervous System",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.739
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.4717
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 0.8625
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0898
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.246
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.5372
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.3875
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 2.5935
+        }
+      ]
+    },
+    {
+      "tissue": "Brain_Spinal_cord_cervical_c-1",
+      "region": "Brain & Nervous System",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.0698
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.8286
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.1297
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1063
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.6612
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.8845
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.5065
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 2.19
+        }
+      ]
+    },
+    {
+      "tissue": "Brain_Substantia_nigra",
+      "region": "Brain & Nervous System",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.8257
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.5903
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 0.936
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0861
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.4558
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.6401
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.4122
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 2.3169
+        }
+      ]
+    },
+    {
+      "tissue": "Breast_Mammary_Tissue",
+      "region": "Skin & Adipose",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.5317
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.3151
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.6038
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0986
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.1855
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.3436
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.6768
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.708
+        }
+      ]
+    },
+    {
+      "tissue": "Cells_Cultured_fibroblasts",
+      "region": "Endocrine & Immune",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.375
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.3844
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.3003
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0806
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.2622
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.3018
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.5345
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.5074
+        }
+      ]
+    },
+    {
+      "tissue": "Cells_EBV-transformed_lymphocytes",
+      "region": "Endocrine & Immune",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.2592
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.0303
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.4355
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1238
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.0018
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.0759
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.6436
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.3979
+        }
+      ]
+    },
+    {
+      "tissue": "Cervix_Ectocervix",
+      "region": "Reproductive",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.6119
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.3968
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.7734
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1266
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.249
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.4152
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.8195
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.8289
+        }
+      ]
+    },
+    {
+      "tissue": "Cervix_Endocervix",
+      "region": "Reproductive",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.7549
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.5134
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.807
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1371
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.3201
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.5554
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.8417
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.9879
+        }
+      ]
+    },
+    {
+      "tissue": "Colon_Sigmoid",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.4697
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.3204
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.4733
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0857
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.1482
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.3115
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.6095
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.9874
+        }
+      ]
+    },
+    {
+      "tissue": "Colon_Transverse",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.3415
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.1263
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.5783
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0913
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.9531
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.1432
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.6708
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.7829
+        }
+      ]
+    },
+    {
+      "tissue": "Colon_Transverse_Mixed_Cell",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.2633
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.1028
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.5608
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1085
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.9673
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.1009
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.6981
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.6608
+        }
+      ]
+    },
+    {
+      "tissue": "Colon_Transverse_Mucosa",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.021
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.7963
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.4336
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1072
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.6041
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.8398
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.6565
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.4773
+        }
+      ]
+    },
+    {
+      "tissue": "Colon_Transverse_Muscularis",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.3407
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.1897
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.4754
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0964
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.0552
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.187
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.6419
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.8454
+        }
+      ]
+    },
+    {
+      "tissue": "Esophagus_Gastroesophageal_Junction",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.443
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.3098
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.442
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0791
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.1384
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.2858
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.5874
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.8339
+        }
+      ]
+    },
+    {
+      "tissue": "Esophagus_Mucosa",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.2277
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.0836
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.4565
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.096
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.9427
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.0857
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.6283
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.5602
+        }
+      ]
+    },
+    {
+      "tissue": "Esophagus_Muscularis",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.4234
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.2925
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.4187
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0767
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.1082
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.2704
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.5699
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.8321
+        }
+      ]
+    },
+    {
+      "tissue": "Fallopian_Tube",
+      "region": "Reproductive",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.7336
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.5152
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.8208
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1444
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.3269
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.5365
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.8453
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.9838
+        }
+      ]
+    },
+    {
+      "tissue": "Heart_Atrial_Appendage",
+      "region": "Heart & Vasculature",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.844
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.7189
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.0238
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0716
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.5756
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.6483
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.3952
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.7022
+        }
+      ]
+    },
+    {
+      "tissue": "Heart_Left_Ventricle",
+      "region": "Heart & Vasculature",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.5458
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.4384
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 0.7814
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0471
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.2718
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.3551
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.2778
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.491
+        }
+      ]
+    },
+    {
+      "tissue": "Kidney_Cortex",
+      "region": "Kidney",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.8671
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.6869
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.1753
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0906
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.5433
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.6856
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.498
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.6401
+        }
+      ]
+    },
+    {
+      "tissue": "Kidney_Medulla",
+      "region": "Kidney",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.2797
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.1114
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.4846
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1333
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.8852
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.1108
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.6835
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.8241
+        }
+      ]
+    },
+    {
+      "tissue": "Liver",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.6174
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.4446
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 0.9991
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0859
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.1102
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.4522
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.4618
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.3689
+        }
+      ]
+    },
+    {
+      "tissue": "Liver_Hepatocyte",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.6227
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.5146
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 0.9714
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0889
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.2053
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.4979
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.453
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.3376
+        }
+      ]
+    },
+    {
+      "tissue": "Liver_Mixed_Cell",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.6424
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.6038
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 0.966
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0791
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.3301
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.5451
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.427
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.3413
+        }
+      ]
+    },
+    {
+      "tissue": "Liver_Portal_Tract",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.6224
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.3228
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.9315
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1781
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.0382
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.4261
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.9391
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.8591
+        }
+      ]
+    },
+    {
+      "tissue": "Lung",
+      "region": "Lung",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.6671
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.448
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.8504
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1444
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.2095
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.4706
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.8256
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.8035
+        }
+      ]
+    },
+    {
+      "tissue": "Minor_Salivary_Gland",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.361
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.0845
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.6188
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1171
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.8526
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.137
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.7102
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.7086
+        }
+      ]
+    },
+    {
+      "tissue": "Muscle_Skeletal",
+      "region": "Muscle",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.6844
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.6715
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 0.8368
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0674
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.4598
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.5826
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.3221
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.4691
+        }
+      ]
+    },
+    {
+      "tissue": "Nerve_Tibial",
+      "region": "Brain & Nervous System",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.7723
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.5212
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.7925
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1548
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.257
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.5866
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.8591
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 1.1874
+        }
+      ]
+    },
+    {
+      "tissue": "Ovary",
+      "region": "Reproductive",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.6384
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.4433
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.6919
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1384
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.3819
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.4628
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.81
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.8803
+        }
+      ]
+    },
+    {
+      "tissue": "Pancreas",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.569
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.2631
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 0.9645
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0569
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.1076
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.3387
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.3747
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.4919
+        }
+      ]
+    },
+    {
+      "tissue": "Pancreas_Acini",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.5544
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.2549
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 0.9822
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.064
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.1368
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.3342
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.3954
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.4698
+        }
+      ]
+    },
+    {
+      "tissue": "Pancreas_Islets",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.0342
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.7853
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.2847
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1322
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.4494
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.8373
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.6019
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 1.3916
+        }
+      ]
+    },
+    {
+      "tissue": "Pancreas_Mixed_Cell",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.5826
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.3452
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 0.9833
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0594
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.2537
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.381
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.3793
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.5294
+        }
+      ]
+    },
+    {
+      "tissue": "Pituitary",
+      "region": "Endocrine & Immune",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.4887
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.226
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.6586
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.194
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.8678
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.2745
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.8509
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 1.9642
+        }
+      ]
+    },
+    {
+      "tissue": "Prostate",
+      "region": "Reproductive",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.5949
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.3491
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.762
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1443
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.0934
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.3913
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.8239
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.9882
+        }
+      ]
+    },
+    {
+      "tissue": "Skin_Not_Sun_Exposed_Suprapubic",
+      "region": "Skin & Adipose",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.3852
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.1524
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.535
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1326
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.0479
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.2046
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.7217
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.736
+        }
+      ]
+    },
+    {
+      "tissue": "Skin_Sun_Exposed_Lower_leg",
+      "region": "Skin & Adipose",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.4388
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.1991
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.5674
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1384
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.0622
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.2566
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.7393
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.7855
+        }
+      ]
+    },
+    {
+      "tissue": "Small_Intestine_Terminal_Ileum",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.4114
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.1331
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.7105
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1211
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.9001
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.2007
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.7893
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.7478
+        }
+      ]
+    },
+    {
+      "tissue": "Small_Intestine_Terminal_Ileum_Lymphoid_Aggregate",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.5489
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.2066
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.8803
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.2004
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.0675
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.3439
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.952
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.6651
+        }
+      ]
+    },
+    {
+      "tissue": "Small_Intestine_Terminal_Ileum_Mixed_Cell",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.4372
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.1975
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.7902
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1589
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.0425
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.2434
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.8812
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.7366
+        }
+      ]
+    },
+    {
+      "tissue": "Spleen",
+      "region": "Endocrine & Immune",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.4974
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.2637
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.8113
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1745
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.0397
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.341
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.8583
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.7083
+        }
+      ]
+    },
+    {
+      "tissue": "Stomach",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.1275
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.9352
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.3935
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.07
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.7658
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.9545
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.5415
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.6572
+        }
+      ]
+    },
+    {
+      "tissue": "Stomach_Mixed_Cell",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.1727
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.0111
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.4546
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0847
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.8584
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.0164
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.5875
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.7124
+        }
+      ]
+    },
+    {
+      "tissue": "Stomach_Mucosa",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.8337
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.6788
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.2106
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0644
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.5551
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.69
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.467
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.5259
+        }
+      ]
+    },
+    {
+      "tissue": "Stomach_Muscularis",
+      "region": "Liver & Digestion",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.3216
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.2783
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.3517
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0696
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.2083
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.2099
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.5445
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.8538
+        }
+      ]
+    },
+    {
+      "tissue": "Testis",
+      "region": "Reproductive",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.5341
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.0838
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.7882
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 1.026
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.5444
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.2692
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 1.1771
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 1.6111
+        }
+      ]
+    },
+    {
+      "tissue": "Thyroid",
+      "region": "Endocrine & Immune",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.7298
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.4713
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.843
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1616
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.1785
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.5209
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.8779
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.9471
+        }
+      ]
+    },
+    {
+      "tissue": "Uterus",
+      "region": "Reproductive",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.7538
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.5255
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.7459
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1248
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.3059
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.5642
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.7945
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.8852
+        }
+      ]
+    },
+    {
+      "tissue": "Vagina",
+      "region": "Reproductive",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 2.5992
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 4.3698
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.7588
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.1241
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 6.1981
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 3.3977
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.8117
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.8122
+        }
+      ]
+    },
+    {
+      "tissue": "Whole_Blood",
+      "region": "Endocrine & Immune",
+      "clusters": [
+        {
+          "clusterId": 0,
+          "clusterName": "Cell Defense & Stress Response",
+          "value": 1.5765
+        },
+        {
+          "clusterId": 1,
+          "clusterName": "Protein Synthesis",
+          "value": 3.5483
+        },
+        {
+          "clusterId": 2,
+          "clusterName": "Immune Response",
+          "value": 1.0617
+        },
+        {
+          "clusterId": 3,
+          "clusterName": "Hormonal & Developmental Regulation",
+          "value": 0.0995
+        },
+        {
+          "clusterId": 4,
+          "clusterName": "Energy Production (Mitochondria)",
+          "value": 5.4355
+        },
+        {
+          "clusterId": 5,
+          "clusterName": "Muscle & Tissue Structure",
+          "value": 2.4637
+        },
+        {
+          "clusterId": 6,
+          "clusterName": "Metabolism",
+          "value": 0.4526
+        },
+        {
+          "clusterId": 7,
+          "clusterName": "Neuronal Signaling",
+          "value": 0.3206
+        }
+      ]
+    }
+  ],
+  "regions": [
+    "Bladder",
+    "Brain & Nervous System",
+    "Endocrine & Immune",
+    "Heart & Vasculature",
+    "Kidney",
+    "Liver & Digestion",
+    "Lung",
+    "Muscle",
+    "Reproductive",
+    "Skin & Adipose"
+  ],
+  "tissues": [
+    "Adipose_Subcutaneous",
+    "Adipose_Visceral_Omentum",
+    "Adrenal_Gland",
+    "Artery_Aorta",
+    "Artery_Coronary",
+    "Artery_Tibial",
+    "Bladder",
+    "Brain_Amygdala",
+    "Brain_Anterior_cingulate_cortex_BA24",
+    "Brain_Caudate_basal_ganglia",
+    "Brain_Cerebellar_Hemisphere",
+    "Brain_Cerebellum",
+    "Brain_Cortex",
+    "Brain_Frontal_Cortex_BA9",
+    "Brain_Hippocampus",
+    "Brain_Hypothalamus",
+    "Brain_Nucleus_accumbens_basal_ganglia",
+    "Brain_Putamen_basal_ganglia",
+    "Brain_Spinal_cord_cervical_c-1",
+    "Brain_Substantia_nigra",
+    "Breast_Mammary_Tissue",
+    "Cells_Cultured_fibroblasts",
+    "Cells_EBV-transformed_lymphocytes",
+    "Cervix_Ectocervix",
+    "Cervix_Endocervix",
+    "Colon_Sigmoid",
+    "Colon_Transverse",
+    "Colon_Transverse_Mixed_Cell",
+    "Colon_Transverse_Mucosa",
+    "Colon_Transverse_Muscularis",
+    "Esophagus_Gastroesophageal_Junction",
+    "Esophagus_Mucosa",
+    "Esophagus_Muscularis",
+    "Fallopian_Tube",
+    "Heart_Atrial_Appendage",
+    "Heart_Left_Ventricle",
+    "Kidney_Cortex",
+    "Kidney_Medulla",
+    "Liver",
+    "Liver_Hepatocyte",
+    "Liver_Mixed_Cell",
+    "Liver_Portal_Tract",
+    "Lung",
+    "Minor_Salivary_Gland",
+    "Muscle_Skeletal",
+    "Nerve_Tibial",
+    "Ovary",
+    "Pancreas",
+    "Pancreas_Acini",
+    "Pancreas_Islets",
+    "Pancreas_Mixed_Cell",
+    "Pituitary",
+    "Prostate",
+    "Skin_Not_Sun_Exposed_Suprapubic",
+    "Skin_Sun_Exposed_Lower_leg",
+    "Small_Intestine_Terminal_Ileum",
+    "Small_Intestine_Terminal_Ileum_Lymphoid_Aggregate",
+    "Small_Intestine_Terminal_Ileum_Mixed_Cell",
+    "Spleen",
+    "Stomach",
+    "Stomach_Mixed_Cell",
+    "Stomach_Mucosa",
+    "Stomach_Muscularis",
+    "Testis",
+    "Thyroid",
+    "Uterus",
+    "Vagina",
+    "Whole_Blood"
+  ]
+}
